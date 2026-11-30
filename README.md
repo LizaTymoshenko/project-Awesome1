@@ -4,18 +4,21 @@
 
 ## Встановлення і запуск
 
-Якщо `uv` ще не встановлено, виконайте в терміналі macOS, Linux або WSL на Windows.
+Якщо `uv` ще не встановлено, виконайте в терміналі macOS, Linux або WSL на Windows:
 
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-Після встановлення відкрийте нове вікно термінала. Виконайте ці команди з кореня проєкту.
+Для Windows PowerShell:
 
-```bash
-uv venv
-source .venv/bin/activate
-uv sync
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+Після встановлення відкрийте нове вікно термінала й виконайте команду з кореня проєкту.
+
+```text
 uv run src/main.py
 ```
 
